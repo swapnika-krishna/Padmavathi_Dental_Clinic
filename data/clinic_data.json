@@ -1,0 +1,340 @@
+{
+  "doctors": [
+    {
+      "id": "doc-1",
+      "name": "Dr. D. Vijaya Kumar",
+      "qualification": "BDS",
+      "specialization": [
+        "Dental Implants",
+        "Root Canal",
+        "Oral Surgery",
+        "Cosmetic Dentistry"
+      ],
+      "experience": "15+ Years",
+      "availability": "Monday – Saturday (9:00 AM – 1:30 PM, 6:00 PM – 9:00 PM)",
+      "bio": "Dr. D. Vijaya Kumar is a veteran dental surgeon with over 15 years of clinical experience. He specializes in complex extractions, surgical dental implants, and root canal therapy. He is highly regarded for his precise diagnostics and warm patient care.",
+      "languages": [
+        "English",
+        "Telugu",
+        "Hindi"
+      ],
+      "photo": "/images/dr_vijaya_kumar_1783591355703.jpg"
+    },
+    {
+      "id": "doc-2",
+      "name": "Dr. D. Aswani Lahari",
+      "qualification": "MDS",
+      "specialization": [
+        "Prosthodontics",
+        "Smile Design",
+        "Root Canal",
+        "Cosmetic Dentistry"
+      ],
+      "experience": "8+ Years",
+      "availability": "Monday – Saturday (9:00 AM – 1:30 PM, 6:00 PM – 9:00 PM)",
+      "bio": "Dr. D. Aswani Lahari is a passionate MDS specialist focusing on aesthetic smiles and prosthodontics. She specializes in cosmetic smile designing, crowns and veneers, and dental bonding, ensuring each patient achieves their dream smile.",
+      "languages": [
+        "English",
+        "Telugu",
+        "Hindi"
+      ],
+      "photo": "https://images.unsplash.com/photo-1594824813573-246434de83fb?auto=format&fit=crop&q=80&w=400"
+    }
+  ],
+  "services": [
+    {
+      "id": "teeth-whitening",
+      "name": "Teeth Whitening",
+      "description": "Brighten your smile by up to 8 shades with our advanced clinical-grade teeth whitening system. Safe, effective, and completely painless.",
+      "estimatedTime": "45-60 Mins",
+      "benefits": [
+        "Instant results in one session",
+        "Removes coffee, tea, and tobacco stains",
+        "Gentle, enamel-safe professional formula"
+      ],
+      "icon": "Sparkles",
+      "image": "https://images.unsplash.com/photo-1448932223576-0b0b0914c5fa?auto=format&fit=crop&q=80&w=600"
+    },
+    {
+      "id": "dental-bonding",
+      "name": "Dental Bonding",
+      "description": "Repair minor chips, cracks, or gaps in your teeth using durable tooth-colored composite resin that blends beautifully with your enamel.",
+      "estimatedTime": "30-60 Mins per tooth",
+      "benefits": [
+        "Highly cost-effective cosmetic fix",
+        "Quick single-visit treatment",
+        "Blends perfectly with surrounding teeth"
+      ],
+      "icon": "Shield",
+      "image": "https://images.unsplash.com/photo-1579684389782-64d84b5e901d?auto=format&fit=crop&q=80&w=600"
+    },
+    {
+      "id": "dental-checkups",
+      "name": "Dental Check-ups",
+      "description": "Comprehensive oral exam featuring visual checking, digital X-rays if needed, plaque inspection, and individualized wellness planning.",
+      "estimatedTime": "20-30 Mins",
+      "benefits": [
+        "Prevent dental issues before they start",
+        "Detailed check of tooth and gum health",
+        "Professional custom advice for daily care"
+      ],
+      "icon": "Stethoscope",
+      "image": "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&q=80&w=600"
+    },
+    {
+      "id": "dental-implants",
+      "name": "Dental Implants",
+      "description": "The gold standard for permanent tooth replacement. Our bio-compatible implants behave and feel exactly like genuine roots and crowns.",
+      "estimatedTime": "2-3 Sessions",
+      "benefits": [
+        "Restores full chewing power & clarity",
+        "Prevents adjacent teeth shifting",
+        "Stimulates bone to maintain facial shape"
+      ],
+      "icon": "Award",
+      "image": "https://images.unsplash.com/photo-1512223792601-592a9809eed4?auto=format&fit=crop&q=80&w=600"
+    },
+    {
+      "id": "dentures-bridges",
+      "name": "Dentures & Bridges",
+      "description": "High-quality, durable partial or complete restorations tailored to match your mouth, restoring functionality and a bright smile.",
+      "estimatedTime": "2-3 Sessions",
+      "benefits": [
+        "Fills spaces from missing teeth",
+        "Improves speaking and mastication",
+        "Preserves natural contour of cheeks and chin"
+      ],
+      "icon": "Grid",
+      "image": "https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&q=80&w=600"
+    },
+    {
+      "id": "root-canal",
+      "name": "Root Canal Treatment",
+      "description": "Save deeply infected or damaged teeth with painless root canal therapy. We clear infection and seal the root canal with premium materials.",
+      "estimatedTime": "45-90 Mins",
+      "benefits": [
+        "Stops intense toothache pain immediately",
+        "Saves your original natural tooth structure",
+        "Prevents spread of infection to adjacent areas"
+      ],
+      "icon": "Heart",
+      "image": "https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&q=80&w=600"
+    },
+    {
+      "id": "teeth-cleaning",
+      "name": "Teeth Cleaning & Scaling",
+      "description": "Professional cleaning to remove stubborn plaque, tartar, and calculus buildup, preventing gum infections and bad breath.",
+      "estimatedTime": "30-45 Mins",
+      "benefits": [
+        "Removes built-up tartar that brushing misses",
+        "Significantly reduces gum bleeding",
+        "Freshens breath and polishes surface enamel"
+      ],
+      "icon": "Sparkles",
+      "image": "https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&q=80&w=600"
+    },
+    {
+      "id": "children-dentistry",
+      "name": "Children Dentistry",
+      "description": "Warm, anxiety-free treatments designed specifically for kids. Focuses on preventative sealants, cavities, and healthy dental habits.",
+      "estimatedTime": "30-45 Mins",
+      "benefits": [
+        "Gentle approach tailored to kids",
+        "Protective dental sealants & fluoride",
+        "Fun, educational advice on daily hygiene"
+      ],
+      "icon": "Smile",
+      "image": "https://images.unsplash.com/photo-1484981138541-3d074aa97716?auto=format&fit=crop&q=80&w=600"
+    },
+    {
+      "id": "laser-dentistry",
+      "name": "Laser Dentistry",
+      "description": "Painless, state-of-the-art dental treatments using advanced lasers for fast healing, minimal bleeding, and highly precise results.",
+      "estimatedTime": "30-60 Mins",
+      "benefits": [
+        "Extremely quiet and drill-free options",
+        "Reduces need for local anesthesia",
+        "Accelerated wound recovery times"
+      ],
+      "icon": "Zap",
+      "image": "https://images.unsplash.com/photo-1581594693702-fbdc51b2763b?auto=format&fit=crop&q=80&w=600"
+    }
+  ],
+  "timings": [
+    {
+      "day": "Monday",
+      "morningTime": "9:00 AM – 1:30 PM",
+      "eveningTime": "6:00 PM – 9:00 PM",
+      "isClosed": false
+    },
+    {
+      "day": "Tuesday",
+      "morningTime": "9:00 AM – 1:30 PM",
+      "eveningTime": "6:00 PM – 9:00 PM",
+      "isClosed": false
+    },
+    {
+      "day": "Wednesday",
+      "morningTime": "9:00 AM – 1:30 PM",
+      "eveningTime": "6:00 PM – 9:00 PM",
+      "isClosed": false
+    },
+    {
+      "day": "Thursday",
+      "morningTime": "9:00 AM – 1:30 PM",
+      "eveningTime": "6:00 PM – 9:00 PM",
+      "isClosed": false
+    },
+    {
+      "day": "Friday",
+      "morningTime": "9:00 AM – 1:30 PM",
+      "eveningTime": "6:00 PM – 9:00 PM",
+      "isClosed": false
+    },
+    {
+      "day": "Saturday",
+      "morningTime": "9:00 AM – 1:30 PM",
+      "eveningTime": "6:00 PM – 9:00 PM",
+      "isClosed": false
+    },
+    {
+      "day": "Sunday",
+      "morningTime": "Closed",
+      "eveningTime": "Closed",
+      "isClosed": true
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev-1",
+      "author": "Sai Kumar",
+      "rating": 5,
+      "text": "Quality treatment and friendly staff.",
+      "date": "2026-06-15"
+    },
+    {
+      "id": "rev-2",
+      "author": "Lakshmi Prasanna",
+      "rating": 5,
+      "text": "Very experienced doctor and excellent service.",
+      "date": "2026-06-28"
+    },
+    {
+      "id": "rev-3",
+      "author": "Rajesh K.",
+      "rating": 5,
+      "text": "Affordable treatment with proper explanation.",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "rev-4",
+      "author": "Anusha Reddy",
+      "rating": 5,
+      "text": "Highly recommended for dental care.",
+      "date": "2026-07-05"
+    },
+    {
+      "id": "rev-5",
+      "author": "G. Venkatesh",
+      "rating": 4,
+      "text": "Excellent hygiene. The doctors spent time to explain the procedure clearly before starting. Highly recommended clinic in Saidabad.",
+      "date": "2026-07-07"
+    }
+  ],
+  "gallery": [
+    {
+      "id": "gal-1",
+      "url": "https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&q=80&w=600",
+      "category": "Interior",
+      "title": "Modern Treatment Area"
+    },
+    {
+      "id": "gal-2",
+      "url": "https://images.unsplash.com/photo-1579684389782-64d84b5e901d?auto=format&fit=crop&q=80&w=600",
+      "category": "Treatment",
+      "title": "Advanced Dental Ergonomic Chair"
+    },
+    {
+      "id": "gal-3",
+      "url": "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&q=80&w=600",
+      "category": "Equipment",
+      "title": "Sterilization & Digital Instruments"
+    },
+    {
+      "id": "gal-4",
+      "url": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=600",
+      "category": "Reception",
+      "title": "Welcoming Front Desk"
+    },
+    {
+      "id": "gal-5",
+      "url": "/images/dr_vijaya_kumar_1783591355703.jpg",
+      "category": "Doctors",
+      "title": "Consultation Chambers"
+    },
+    {
+      "id": "gal-6",
+      "url": "https://images.unsplash.com/photo-1484981138541-3d074aa97716?auto=format&fit=crop&q=80&w=600",
+      "category": "Patients",
+      "title": "Healthy Smiling Families"
+    }
+  ],
+  "appointments": [
+    {
+      "id": "apt-19062",
+      "patientName": "Swapnika Krishna Jakka",
+      "phone": "+916281181993",
+      "email": "vu.241fa04509@gmail.com",
+      "age": 19,
+      "gender": "Female",
+      "doctorId": "doc-1",
+      "serviceId": "teeth-whitening",
+      "date": "2026-07-10",
+      "time": "11:15 AM",
+      "notes": "",
+      "status": "Pending",
+      "createdAt": "2026-07-09T09:54:42.264Z"
+    },
+    {
+      "id": "apt-1",
+      "patientName": "K. Satish",
+      "phone": "+91 98765 43210",
+      "email": "satish.k@gmail.com",
+      "age": 34,
+      "gender": "Male",
+      "doctorId": "doc-1",
+      "serviceId": "teeth-whitening",
+      "date": "2026-07-09",
+      "time": "10:30 AM",
+      "notes": "Requires primary checkup and whitening",
+      "status": "Confirmed",
+      "createdAt": "2026-07-08T10:00:00Z"
+    },
+    {
+      "id": "apt-2",
+      "patientName": "M. Shravya",
+      "phone": "+91 87654 32109",
+      "email": "shravya.m@gmail.com",
+      "age": 28,
+      "gender": "Female",
+      "doctorId": "doc-2",
+      "serviceId": "root-canal",
+      "date": "2026-07-10",
+      "time": "11:15 AM",
+      "notes": "Referred by regular patient. Left molar pain.",
+      "status": "Pending",
+      "createdAt": "2026-07-08T14:30:00Z"
+    }
+  ],
+  "inquiries": [
+    {
+      "id": "inq-1",
+      "name": "Ramesh Reddy",
+      "email": "ramesh.r@gmail.com",
+      "phone": "+91 94401 23456",
+      "message": "Do you offer flexible installments for dental implants?",
+      "status": "Unread",
+      "createdAt": "2026-07-08T09:15:00Z"
+    }
+  ]
+}

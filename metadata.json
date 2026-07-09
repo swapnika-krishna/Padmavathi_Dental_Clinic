@@ -1,0 +1,6 @@
+{
+  "name": "Padmavathi Dental Clinic",
+  "description": "A premium, modern, and professional website for Padmavathi Dental Clinic featuring online appointment booking, services catalog, clinic reviews, and an admin management dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
